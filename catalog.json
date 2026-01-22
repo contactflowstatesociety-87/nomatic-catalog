@@ -1,0 +1,1509 @@
+{
+  "brand": "NOMATIC",
+  "source": "https://www.nomatic.com",
+  "generated_at_local": "2026-01-22 16:30:56",
+  "seed": "https://www.nomatic.com/collections/all",
+  "product_count": 75,
+  "products": [
+    {
+      "id": "access-pouch",
+      "name": "Access Pouch",
+      "url": "https://www.nomatic.com/products/access-pouch",
+      "price": "49.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "access-sling",
+      "name": "Access Sling",
+      "url": "https://www.nomatic.com/products/access-sling",
+      "price": "59.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "battery-case",
+      "name": "McKinnon Battery Case",
+      "url": "https://www.nomatic.com/products/battery-case",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "camera-pack",
+      "name": "McKinnon Camera Pack 35L",
+      "url": "https://www.nomatic.com/products/camera-pack",
+      "price": "419.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "camera-pack-waist-strap",
+      "name": "McKinnon Waist Straps",
+      "url": "https://www.nomatic.com/products/camera-pack-waist-strap",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "carry-on-classic",
+      "name": "Carry-On Classic",
+      "url": "https://www.nomatic.com/products/carry-on-classic",
+      "price": "469.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "check-in",
+      "name": "Check-In Classic",
+      "url": "https://www.nomatic.com/products/check-in",
+      "price": "649.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "cube-pack",
+      "name": "McKinnon Camera Cube Pack 21L",
+      "url": "https://www.nomatic.com/products/cube-pack",
+      "price": "129.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "flowstate-full-zip-hoodie",
+      "name": "Flowstate Full-Zip Hoodie",
+      "url": "https://www.nomatic.com/products/flowstate-full-zip-hoodie",
+      "price": "124.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "flowstate-pullover-hoodie",
+      "name": "Flowstate Pullover Hoodie",
+      "url": "https://www.nomatic.com/products/flowstate-pullover-hoodie",
+      "price": "114.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "large-divider-set",
+      "name": "McKinnon Camera Pack 35L Divider Kit - Long",
+      "url": "https://www.nomatic.com/products/large-divider-set",
+      "price": "59.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "larq-x-nomatic-water-bottle",
+      "name": "LARQ X NOMATIC Insulated Water Bottle",
+      "url": "https://www.nomatic.com/products/larq-x-nomatic-water-bottle",
+      "price": "79.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "laundry-bag",
+      "name": "Laundry Bag",
+      "url": "https://www.nomatic.com/products/laundry-bag",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "luma-camera-pack-18l-1",
+      "name": "Luma Camera Pack 18L",
+      "url": "https://www.nomatic.com/products/luma-camera-pack-18l-1",
+      "price": "229.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "luma-camera-sling-12l-1",
+      "name": "Luma Camera Sling 12L - Sale",
+      "url": "https://www.nomatic.com/products/luma-camera-sling-12l-1",
+      "price": "97.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "luma-camera-sling-9l-1",
+      "name": "Luma Camera Sling 9L - Sale",
+      "url": "https://www.nomatic.com/products/luma-camera-sling-9l-1",
+      "price": "83.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "luma-shock-cord-2-pack",
+      "name": "Luma Shock Cord 2-Pack",
+      "url": "https://www.nomatic.com/products/luma-shock-cord-2-pack",
+      "price": "9.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-backpack-25l",
+      "name": "McKinnon Camera Pack 25L",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-backpack-25l",
+      "price": "349.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-messenger-13l",
+      "name": "McKinnon Camera Messenger 13L",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-messenger-13l",
+      "price": "199.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-pack-25l-1-small-cube",
+      "name": "McKinnon Camera Pack 25L + 1 Small Cube - Sale",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-pack-25l-1-small-cube",
+      "price": "244.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-pack-25l-ranger",
+      "name": "McKinnon Camera Pack 25L",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-pack-25l-ranger",
+      "price": "399.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-pack-rain-cover",
+      "name": "McKinnon Camera Pack 35L Rain Cover",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-pack-rain-cover",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-sling-8l",
+      "name": "McKinnon Camera Sling 8L",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-sling-8l",
+      "price": "169.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-camera-tech-organizer",
+      "name": "McKinnon Tech Organizer",
+      "url": "https://www.nomatic.com/products/mckinnon-camera-tech-organizer",
+      "price": "74.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-divider-set",
+      "name": "McKinnon Camera Pack 25L Divider Kit",
+      "url": "https://www.nomatic.com/products/mckinnon-divider-set",
+      "price": "39.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "mckinnon-small-cube-single",
+      "name": "McKinnon Camera Cube - Small",
+      "url": "https://www.nomatic.com/products/mckinnon-small-cube-single",
+      "price": "49.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "memory-card-case",
+      "name": "McKinnon Memory Card Case",
+      "url": "https://www.nomatic.com/products/memory-card-case",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "method-luggage-bundle-free-travel-pack",
+      "name": "Method Luggage Bundle + Free Travel Pack",
+      "url": "https://www.nomatic.com/products/method-luggage-bundle-free-travel-pack",
+      "price": "799.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "method-luggage-carry-on",
+      "name": "Method Luggage Carry-On",
+      "url": "https://www.nomatic.com/products/method-luggage-carry-on",
+      "price": "349.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "method-luggage-check-in",
+      "name": "Method Luggage Check-In",
+      "url": "https://www.nomatic.com/products/method-luggage-check-in",
+      "price": "449.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-backpack-15l",
+      "name": "Navigator Pack 15L",
+      "url": "https://www.nomatic.com/products/navigator-backpack-15l",
+      "price": "279.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-carry-on-37l",
+      "name": "Navigator Carry-On 37L",
+      "url": "https://www.nomatic.com/products/navigator-carry-on-37l",
+      "price": "449.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-collapsible-duffle-42l",
+      "name": "Navigator Collapsible Duffel 42L",
+      "url": "https://www.nomatic.com/products/navigator-collapsible-duffle-42l",
+      "price": "99.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-collapsible-sling-3l",
+      "name": "Navigator Collapsible Sling 3L",
+      "url": "https://www.nomatic.com/products/navigator-collapsible-sling-3l",
+      "price": "59.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-collapsible-sling-6l",
+      "name": "Navigator Collapsible Sling 6L",
+      "url": "https://www.nomatic.com/products/navigator-collapsible-sling-6l",
+      "price": "84.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-collapsible-tote-28l",
+      "name": "Navigator Collapsible Tote 28L",
+      "url": "https://www.nomatic.com/products/navigator-collapsible-tote-28l",
+      "price": "69.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-rain-cover",
+      "name": "Rain Fly",
+      "url": "https://www.nomatic.com/products/navigator-rain-cover",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-rs-pack-15l",
+      "name": "Navigator RS Pack 15L",
+      "url": "https://www.nomatic.com/products/navigator-rs-pack-15l",
+      "price": "179.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-rs-sling-10l",
+      "name": "Navigator RS Sling 10L",
+      "url": "https://www.nomatic.com/products/navigator-rs-sling-10l",
+      "price": "139.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-rs-sling-1l",
+      "name": "Navigator RS Sling 1L",
+      "url": "https://www.nomatic.com/products/navigator-rs-sling-1l",
+      "price": "79.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-rs-sling-6l",
+      "name": "Navigator RS Sling 6L",
+      "url": "https://www.nomatic.com/products/navigator-rs-sling-6l",
+      "price": "119.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-sling-10l",
+      "name": "Navigator Sling 10L",
+      "url": "https://www.nomatic.com/products/navigator-sling-10l",
+      "price": "169.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-sling-1l",
+      "name": "Navigator Sling 1L",
+      "url": "https://www.nomatic.com/products/navigator-sling-1l",
+      "price": "99.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-sling-6l",
+      "name": "Navigator Sling 6L",
+      "url": "https://www.nomatic.com/products/navigator-sling-6l",
+      "price": "149.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "navigator-travel-backpack-32l",
+      "name": "Navigator Travel Backpack 32L",
+      "url": "https://www.nomatic.com/products/navigator-travel-backpack-32l",
+      "price": "419.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-30l-travel-bag",
+      "name": "Travel Bag 30L",
+      "url": "https://www.nomatic.com/products/nomatic-30l-travel-bag",
+      "price": "309.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-messenger-bag",
+      "name": "Messenger Bag",
+      "url": "https://www.nomatic.com/products/nomatic-messenger-bag",
+      "price": "299.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-notebook",
+      "name": "Notebook",
+      "url": "https://www.nomatic.com/products/nomatic-notebook",
+      "price": "17.49",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-planner",
+      "name": "Planner",
+      "url": "https://www.nomatic.com/products/nomatic-planner",
+      "price": "14.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-shirt-organizer",
+      "name": "Shirt Organizer",
+      "url": "https://www.nomatic.com/products/nomatic-shirt-organizer",
+      "price": "34.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-toiletry-bag",
+      "name": "Toiletry Bag 2.0",
+      "url": "https://www.nomatic.com/products/nomatic-toiletry-bag",
+      "price": "79.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-travel-bag",
+      "name": "Travel Bag 40L",
+      "url": "https://www.nomatic.com/products/nomatic-travel-bag",
+      "price": "329.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "nomatic-waist-straps",
+      "name": "Waist Straps",
+      "url": "https://www.nomatic.com/products/nomatic-waist-straps",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "outset-jacket",
+      "name": "Outset Jacket",
+      "url": "https://www.nomatic.com/products/outset-jacket",
+      "price": "184.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "outset-long-sleeve-t-shirt",
+      "name": "Outset Long Sleeve T-Shirt",
+      "url": "https://www.nomatic.com/products/outset-long-sleeve-t-shirt",
+      "price": "64.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "outset-polo",
+      "name": "Outset Polo",
+      "url": "https://www.nomatic.com/products/outset-polo",
+      "price": "74.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "outset-short-7",
+      "name": "Outset Short 7\"",
+      "url": "https://www.nomatic.com/products/outset-short-7",
+      "price": "69.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "outset-short-9",
+      "name": "Outset Short 9\"",
+      "url": "https://www.nomatic.com/products/outset-short-9",
+      "price": "69.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "outset-soft-shell-jacket",
+      "name": "Outset Soft-Shell Jacket",
+      "url": "https://www.nomatic.com/products/outset-soft-shell-jacket",
+      "price": "299.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "packing-cubes",
+      "name": "Compression Packing Cubes",
+      "url": "https://www.nomatic.com/products/packing-cubes",
+      "price": "39.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "peter-mckinnon-camera-bag-accessory-strap-set-of-2",
+      "name": "McKinnon Accessory Straps (Set of 2)",
+      "url": "https://www.nomatic.com/products/peter-mckinnon-camera-bag-accessory-strap-set-of-2",
+      "price": "19.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "peter-mckinnon-large-packing-cube",
+      "name": "McKinnon Camera Cube - Large",
+      "url": "https://www.nomatic.com/products/peter-mckinnon-large-packing-cube",
+      "price": "69.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "phone-wallet",
+      "name": "Phone Wallet",
+      "url": "https://www.nomatic.com/products/phone-wallet",
+      "price": "49.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "shoe-cube",
+      "name": "Shoe Cube",
+      "url": "https://www.nomatic.com/products/shoe-cube",
+      "price": "29.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "small-divider-set",
+      "name": "McKinnon Camera Pack 35L Divider Kit - Short",
+      "url": "https://www.nomatic.com/products/small-divider-set",
+      "price": "44.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-nomatic-backpack",
+      "name": "Backpack",
+      "url": "https://www.nomatic.com/products/the-nomatic-backpack",
+      "price": "329.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-nomatic-travel-pack",
+      "name": "Travel Pack",
+      "url": "https://www.nomatic.com/products/the-nomatic-travel-pack",
+      "price": "349.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-outset-jacket",
+      "name": "Outset Jacket - Hoodie",
+      "url": "https://www.nomatic.com/products/the-outset-jacket",
+      "price": "199.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-outset-jogger",
+      "name": "Outset Jogger",
+      "url": "https://www.nomatic.com/products/the-outset-jogger",
+      "price": "129.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-outset-pant",
+      "name": "Outset Pant - Classic Fit",
+      "url": "https://www.nomatic.com/products/the-outset-pant",
+      "price": "129.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-outset-pant-slim-fit",
+      "name": "Outset Pant - Slim Fit",
+      "url": "https://www.nomatic.com/products/the-outset-pant-slim-fit",
+      "price": "90.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "the-outset-t-shirt",
+      "name": "Outset T-Shirt",
+      "url": "https://www.nomatic.com/products/the-outset-t-shirt",
+      "price": "49.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "vacuum-bag-2-0",
+      "name": "Vacuum Bag 2.0",
+      "url": "https://www.nomatic.com/products/vacuum-bag-2-0",
+      "price": "44.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "waist-straps-v1",
+      "name": "Waist Straps - V1",
+      "url": "https://www.nomatic.com/products/waist-straps-v1",
+      "price": "14.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    },
+    {
+      "id": "wallet",
+      "name": "Wallet",
+      "url": "https://www.nomatic.com/products/wallet",
+      "price": "19.99",
+      "key_line_items": [
+        "Shop All",
+        "Best Sellers",
+        "All Backpacks & Bags",
+        "Backpacks",
+        "Travel Bags",
+        "Laptop Bags",
+        "Slings & Hip Packs",
+        "Collapsible Bags",
+        "All Luggage",
+        "Carry-On Luggage",
+        "Check-In Luggage",
+        "All Camera"
+      ]
+    }
+  ]
+}
